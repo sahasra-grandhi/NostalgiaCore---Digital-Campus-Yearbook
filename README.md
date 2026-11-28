@@ -1,1 +1,1 @@
-# SeatSure---Event-Ticket-Booking
+# NostalgiaCore---Digital-Campus-Yearbook
